@@ -1,0 +1,1 @@
+O aplicativo está integrado a API do Banco Central.
