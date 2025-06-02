@@ -30,6 +30,8 @@ Para rodar o GlobalMotors localmente, os seguintes pré requisitos devem ser seg
 
     `npm install react-native-calendars`
 
+    `npm install @react-native-picker/picker --save`
+
 3. Rode o projeto:
 
     `npx expo start`
