@@ -40,4 +40,5 @@ Para rodar o GlobalMotors localmente, os seguintes pré requisitos devem ser seg
     `npx expo run:android`
 
 4.1. Se for um dispositivo MacOS com Xcode instalado, rode:
+
     `npx expo run:ios`
