@@ -22,6 +22,7 @@ Para rodar o GlobalMotors localmente, os seguintes pré requisitos devem ser seg
 
     `npx expo install`
 3. Execute: 
+
     `cd android`
 
     `gradlew clean`
