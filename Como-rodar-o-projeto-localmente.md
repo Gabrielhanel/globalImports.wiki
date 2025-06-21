@@ -16,22 +16,27 @@ Para rodar o GlobalMotors localmente, os seguintes pré requisitos devem ser seg
 1. Clone o repositório Github
 2. Instale as dependências:
     
+    `npx expo prebuild`
+
     `npm install`
 
-    `npm install @react-navigation/native`
+    `npx expo install`
+3. Execute: 
+    `cd android`
 
-    `npm install @react-navigation/stack`
+    `gradlew clean`
 
-    `npm install @expo-google-fonts/k2d expo-font`
+    `cd ..`
 
     `npm install @react-navigation/bottom-tabs`
 
-    `npm install --save @react-native-vector-icons/fontawesome6 @react-native-vector-icons/evil-icons`
+    `npx expo install react-native-screens react-native-safe-area-context react-native-gesture-handler`
 
-    `npm install react-native-calendars`
+    `npm install @react-native-community/datetimepicker --save`
 
-    `npm install @react-native-picker/picker --save`
+4. Com um emulador (Android Studio) ou um celular android conectado via cabo USB aberto, rode:
 
-3. Rode o projeto:
+    `npx expo run:android`
 
-    `npx expo start`
+4.1. Se for um dispositivo MacOS com Xcode instalado, rode:
+    `npx expo run:ios`
